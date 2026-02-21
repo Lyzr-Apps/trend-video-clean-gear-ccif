@@ -1,0 +1,34 @@
+{
+  "agent_name": "YouTube Publisher Agent",
+  "agent_id": "6998714792ed7d63ef102c64",
+  "description": "Uploads approved rendered video to connected YouTube channels with generated title, description, tags, and #Shorts metadata",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "youtube_url": "string",
+    "video_id": "string",
+    "channel_name": "string",
+    "upload_status": "string",
+    "title": "string",
+    "description": "string",
+    "tags": [
+      "string"
+    ],
+    "privacy_status": "string",
+    "published_at": "string"
+  },
+  "example_response": {
+    "youtube_url": "sample string",
+    "video_id": "sample string",
+    "channel_name": "sample string",
+    "upload_status": "sample string",
+    "title": "sample string",
+    "description": "sample string",
+    "tags": [
+      "sample string"
+    ],
+    "privacy_status": "sample string",
+    "published_at": "sample string"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+      {"id": "trend_content_manager", "type": "Agent", "label": "Trend Content Manager", "nodeCategory": "agent", "agent_id": "6998712c0c34a42cc6b18681"},
+      {"id": "trend_scraper_agent", "type": "Agent", "label": "Trend Scraper Agent", "nodeCategory": "agent", "agent_id": "69987115e5f0636eb70566b9"},
+      {"id": "news_research_agent", "type": "Agent", "label": "News Research Agent", "nodeCategory": "agent", "agent_id": "699871150c34a42cc6b1867d"},
+      {"id": "script_writer_agent", "type": "Agent", "label": "Script Writer Agent", "nodeCategory": "agent", "agent_id": "69987116287fc1efe03969c7"},
+      {"id": "video_producer_agent", "type": "Agent", "label": "Video Producer Agent", "nodeCategory": "agent", "agent_id": "69987147ce3cbf4cb9386a17"},
+      {"id": "youtube_publisher_agent", "type": "Agent", "label": "YouTube Publisher Agent", "nodeCategory": "agent", "agent_id": "6998714792ed7d63ef102c64"},
+      {"id": "output_node", "type": "Output", "label": "Output", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "trend_content_manager"},
+      {"source": "trend_content_manager", "target": "trend_scraper_agent"},
+      {"source": "trend_content_manager", "target": "news_research_agent"},
+      {"source": "trend_content_manager", "target": "script_writer_agent"},
+      {"source": "trend_content_manager", "target": "video_producer_agent"},
+      {"source": "video_producer_agent", "target": "youtube_publisher_agent"},
+      {"source": "youtube_publisher_agent", "target": "output_node"}
+    ]
+  }
+}

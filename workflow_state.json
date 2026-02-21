@@ -1,0 +1,34 @@
+{
+  "agents": {
+    "trend_content_manager": {
+      "agent_id": "6998712c0c34a42cc6b18681",
+      "name": "Trend Content Manager",
+      "type": "manager"
+    },
+    "trend_scraper_agent": {
+      "agent_id": "69987115e5f0636eb70566b9",
+      "name": "Trend Scraper Agent",
+      "type": "sub-agent"
+    },
+    "news_research_agent": {
+      "agent_id": "699871150c34a42cc6b1867d",
+      "name": "News Research Agent",
+      "type": "sub-agent"
+    },
+    "script_writer_agent": {
+      "agent_id": "69987116287fc1efe03969c7",
+      "name": "Script Writer Agent",
+      "type": "sub-agent"
+    },
+    "video_producer_agent": {
+      "agent_id": "69987147ce3cbf4cb9386a17",
+      "name": "Video Producer Agent",
+      "type": "independent"
+    },
+    "youtube_publisher_agent": {
+      "agent_id": "6998714792ed7d63ef102c64",
+      "name": "YouTube Publisher Agent",
+      "type": "independent"
+    }
+  }
+}

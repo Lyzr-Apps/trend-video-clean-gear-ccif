@@ -1,0 +1,32 @@
+{
+  "agent_name": "Trend Scraper Agent",
+  "agent_id": "69987115e5f0636eb70566b9",
+  "description": "Fetches current trending topics from Google Trends US, extracts topic names, search volume, and category metadata",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topics": [
+      {
+        "name": "string",
+        "search_volume": "string",
+        "category": "string",
+        "trending_since": "string",
+        "related_queries": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "topics": [
+      {
+        "name": "sample string",
+        "search_volume": "sample string",
+        "category": "sample string",
+        "trending_since": "sample string",
+        "related_queries": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

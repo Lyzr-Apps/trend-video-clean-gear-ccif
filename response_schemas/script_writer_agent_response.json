@@ -1,0 +1,42 @@
+{
+  "agent_name": "Script Writer Agent",
+  "agent_id": "69987116287fc1efe03969c7",
+  "description": "Generates a 30-60 second news-style narration script with scene-by-scene visual directions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "total_duration_seconds": "number",
+    "word_count": "number",
+    "scenes": [
+      {
+        "scene_number": "number",
+        "narration": "string",
+        "visual_direction": "string",
+        "duration_seconds": "number",
+        "music_mood": "string"
+      }
+    ],
+    "full_script": "string",
+    "tags": ["string"],
+    "description": "string"
+  },
+  "example_response": {
+    "title": "sample string",
+    "total_duration_seconds": 0,
+    "word_count": 0,
+    "scenes": [
+      {
+        "scene_number": 0,
+        "narration": "sample string",
+        "visual_direction": "sample string",
+        "duration_seconds": 0,
+        "music_mood": "sample string"
+      }
+    ],
+    "full_script": "sample string",
+    "tags": ["sample string"],
+    "description": "sample string"
+  }
+}

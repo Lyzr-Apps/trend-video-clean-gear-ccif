@@ -1,0 +1,42 @@
+{
+  "agent_name": "Video Producer Agent",
+  "agent_id": "69987147ce3cbf4cb9386a17",
+  "description": "Takes approved script and visual cues, sends to Remotion rendering pipeline with ElevenLabs voiceover, returns preview video URL",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "video_url": "string",
+    "thumbnail_url": "string",
+    "duration_seconds": "number",
+    "file_size_mb": "number",
+    "resolution": "string",
+    "status": "string",
+    "title": "string",
+    "description": "string",
+    "tags": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "video_url": "sample string",
+    "thumbnail_url": "sample string",
+    "duration_seconds": 0,
+    "file_size_mb": 0,
+    "resolution": "sample string",
+    "status": "sample string",
+    "title": "sample string",
+    "description": "sample string",
+    "tags": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

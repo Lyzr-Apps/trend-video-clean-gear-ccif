@@ -1,0 +1,100 @@
+{
+  "agent_name": "Trend Content Manager",
+  "agent_id": "6998712c0c34a42cc6b18681",
+  "description": "Coordinates trend discovery, news research, and script generation; aggregates a complete script with visual cues for review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "selected_topic": {
+      "name": "string",
+      "search_volume": "string",
+      "category": "string",
+      "trending_since": "string"
+    },
+    "research": {
+      "summary": "string",
+      "key_facts": [
+        "string"
+      ],
+      "quotes": [
+        {
+          "quote": "string",
+          "source": "string"
+        }
+      ],
+      "media_urls": [
+        {
+          "url": "string",
+          "type": "string",
+          "description": "string"
+        }
+      ]
+    },
+    "script": {
+      "title": "string",
+      "total_duration_seconds": "number",
+      "word_count": "number",
+      "scenes": [
+        {
+          "scene_number": "number",
+          "narration": "string",
+          "visual_direction": "string",
+          "duration_seconds": "number",
+          "music_mood": "string"
+        }
+      ],
+      "full_script": "string",
+      "tags": [
+        "string"
+      ],
+      "description": "string"
+    }
+  },
+  "example_response": {
+    "selected_topic": {
+      "name": "sample string",
+      "search_volume": "sample string",
+      "category": "sample string",
+      "trending_since": "sample string"
+    },
+    "research": {
+      "summary": "sample string",
+      "key_facts": [
+        "sample string"
+      ],
+      "quotes": [
+        {
+          "quote": "sample string",
+          "source": "sample string"
+        }
+      ],
+      "media_urls": [
+        {
+          "url": "sample string",
+          "type": "sample string",
+          "description": "sample string"
+        }
+      ]
+    },
+    "script": {
+      "title": "sample string",
+      "total_duration_seconds": 0,
+      "word_count": 0,
+      "scenes": [
+        {
+          "scene_number": 0,
+          "narration": "sample string",
+          "visual_direction": "sample string",
+          "duration_seconds": 0,
+          "music_mood": "sample string"
+        }
+      ],
+      "full_script": "sample string",
+      "tags": [
+        "sample string"
+      ],
+      "description": "sample string"
+    }
+  }
+}

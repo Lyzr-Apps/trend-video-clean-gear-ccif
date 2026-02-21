@@ -1,0 +1,44 @@
+{
+  "agent_name": "News Research Agent",
+  "agent_id": "699871150c34a42cc6b1867d",
+  "description": "Searches the web for news articles, facts, context, and relevant image/video URLs about the selected trending topic",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topic_summary": "string",
+    "key_facts": ["string"],
+    "notable_quotes": [
+      {
+        "quote": "string",
+        "source": "string"
+      }
+    ],
+    "media_urls": [
+      {
+        "url": "string",
+        "type": "string",
+        "description": "string"
+      }
+    ],
+    "background_context": "string"
+  },
+  "example_response": {
+    "topic_summary": "sample string",
+    "key_facts": ["sample string"],
+    "notable_quotes": [
+      {
+        "quote": "sample string",
+        "source": "sample string"
+      }
+    ],
+    "media_urls": [
+      {
+        "url": "sample string",
+        "type": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "background_context": "sample string"
+  }
+}
